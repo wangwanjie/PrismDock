@@ -4,9 +4,9 @@
 
 <h1 align="center">PrismDock</h1>
 
-<p align="center">为 Claude Desktop 创建带彩色图标的独立实例入口（macOS）</p>
+<p align="center">为 Claude Desktop 与 ChatGPT 桌面版创建带彩色图标的独立实例入口（macOS）</p>
 
-配置一次后，双击「应用程序」里的 `Claude <名称>.app` 即可打开对应实例。原版 Claude 可同时运行，重复双击只会前置已有窗口。全部使用 macOS 原生技术（SwiftUI、AppKit、Foundation、Security、CryptoKit），运行时无需 Python、AppleScript、Xcode 或后台服务。
+配置一次后，双击「应用程序」里的 `Claude <名称>.app` 即可打开对应实例。原版 Claude / ChatGPT 可同时运行，重复双击只会前置已有窗口。全部使用 macOS 原生技术（SwiftUI、AppKit、Foundation、Security、CryptoKit），运行时无需 Python、AppleScript、Xcode 或后台服务。
 
 ## 下载
 
@@ -29,6 +29,8 @@ PrismDock 内置 [Sparkle](https://sparkle-project.org) 自动更新：启动后
 | 多实例入口 | 为每个实例生成独立的 `Claude <名称>.app`，图标按所选颜色着色，Finder、Spotlight、Dock 里一眼区分 |
 | 独立数据目录 | 每个实例使用自己的资料目录与 Gateway 配置，与原版 Claude 并行运行 |
 | Gateway 连接 | 独立 Base URL、静态凭据（Bearer 或 X-API-Key）、模型自动发现或手填，密钥存入钥匙串 |
+| ChatGPT 多开 | 为 ChatGPT 桌面版创建独立实例：独立资料目录与 `CODEX_HOME`，可分别登录不同账号，也可配置网关登录 |
+| Claude 用 GPT 模型 | 模型映射：Sonnet / Opus / Fable / Haiku 各档位填写显示名与实际模型，本地转换代理把请求转成 OpenAI Responses / Chat 格式；代理随实例启动、随实例退出 |
 | 代理设置 | 实例启动时可附带代理参数 |
 | Dock 图标换色 | 可选 APFS 副本，启动前自动准备染色副本，运行中的 Dock 图标同样换色 |
 | 接管已有实例 | 发现旧脚本（`claude-mac.py`）创建的实例并接管，不覆盖原有配置 |
@@ -39,7 +41,7 @@ PrismDock 内置 [Sparkle](https://sparkle-project.org) 自动更新：启动后
 ## 快速开始
 
 1. 打开 PrismDock，点击「新建实例…」（⌘N）。
-2. 填写名称，选择颜色，按需配置 Gateway 地址、鉴权方式与模型。
+2. 选择 Claude 或 ChatGPT，填写名称、选择颜色，按需配置 Gateway 地址、鉴权方式与模型（Claude 使用 GPT 模型时开启「经本地转换代理」并填写模型映射）。
 3. 选择安装位置（优先 `/Applications`，无权限时用 `~/Applications`），创建并启动。
 4. 之后直接双击 `Claude <名称>.app`，无需再打开 PrismDock。
 
@@ -52,4 +54,4 @@ PrismDock 内置 [Sparkle](https://sparkle-project.org) 自动更新：启动后
 ## 系统要求
 
 - macOS 14.0 及以上，Apple 芯片
-- 已安装 Claude Desktop
+- 已安装 Claude Desktop 或 ChatGPT 桌面版

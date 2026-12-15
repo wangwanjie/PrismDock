@@ -12,9 +12,10 @@
 |---|---|
 | `project.yml` | XcodeGen 工程定义，`PrismDock.xcodeproj` 由它生成 |
 | `PrismDock/` | 管理器：SwiftUI 生命周期、`AppModel`（`@MainActor @Observable`）、各功能视图 |
-| `PrismLauncher/` | 入口模板：读取自身 UUID，调用共享 `openOrActivate` 后退出，`LSUIElement = YES` |
+| `PrismLauncher/` | 入口模板：读取自身 UUID，调用共享 `openOrActivate` 后退出，`LSUIElement = YES`；以 `--prism-bridge <UUID>` 运行时作为本地转换代理常驻，实例退出后结束 |
 | `Packages/PrismCore/Sources/ProfileCore` | 标识校验、路径策略、清单、错误枚举、文件锁、安全文件 I/O、事务日志模型、OSLog |
 | `Packages/PrismCore/Sources/ClaudeRuntime` | Claude 定位与签名检查、argv 读取、进程匹配、启动/激活/退出、副本过期判定 |
+| `Packages/PrismCore/Sources/PrismBridge` | 本地转换代理：Anthropic Messages ↔ OpenAI Responses / Chat Completions，模型档位映射 |
 | `Packages/PrismCore/Sources/ProfileManagement` | 保序 JSON、网关校验、Desktop 配置服务、事务引擎、图标着色、入口安装、APFS 副本、迁移扫描、编排 |
 | `Tools/FakeClaude` | 仅测试使用的假 Claude 主进程（自绘图标） |
 | `Tools/MockGateway` | 仅测试使用的本机 Anthropic Messages 兼容网关，只记录方法/路径/鉴权方式/模型 |
@@ -40,7 +41,7 @@ xcodebuild -project PrismDock.xcodeproj -scheme PrismDock -configuration Release
 cd Packages/PrismCore && swift test
 ```
 
-默认 `test` 动作包含三个包测试 target、`PrismDockTests` 与 `PrismDockUITests`。全部测试使用临时根目录（`/private/tmp/prismdock-*` 或系统临时目录），不会读写真实 Claude、HostXium 或 CC Switch 配置。
+默认 `test` 动作包含四个包测试 target、`PrismDockTests` 与 `PrismDockUITests`。全部测试使用临时根目录（`/private/tmp/prismdock-*` 或系统临时目录），不会读写真实 Claude、HostXium 或 CC Switch 配置。
 
 ## 实机验收（显式运行）
 
