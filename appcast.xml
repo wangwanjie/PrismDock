@@ -7,17 +7,17 @@
         <language>zh-Hans</language>
         <item>
             <title>0.1.3</title>
-            <pubDate>Tue, 15 Dec 2026 19:13:46 +0800</pubDate>
+            <pubDate>Tue, 15 Dec 2026 19:31:07 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.3</link>
-            <sparkle:version>5</sparkle:version>
+            <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.3/PrismDock-0.1.3-arm64.dmg" length="3446477" type="application/octet-stream" sparkle:edSignature="Z6Ohmrez68Hh6CLI89sYuGcKcOmZdZi450aNQP3ZpXUsUau3d5KA34I+YoLPRqJLb6Scd9/bzZ8O5aEiaJrODA==" />
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.3/PrismDock-0.1.3-arm64.dmg" length="3447451" type="application/octet-stream" sparkle:edSignature="A4gpvpOsFzKzdZYndMmf/zQSqLpWv/rZ0++pdg4KNOWT+LppOZYjq7Gy2/ExmftzgrxYxcLpdADa4j1rKhYyCQ==" />
             <description>&lt;h2&gt;新增&lt;/h2&gt;
 &lt;ul&gt;&lt;li&gt;支持 ChatGPT 桌面版多开：每个实例使用独立资料目录与 &lt;code&gt;CODEX_HOME&lt;/code&gt;，可分别登录不同账号，也可配置网关登录（Base URL、密钥、默认模型，支持获取模型列表）&lt;/li&gt;&lt;li&gt;Claude 实例可使用 GPT 等非 Anthropic 模型：网关设置中开启「经本地转换代理」，为 Sonnet / Opus / Fable / Haiku 档位填写菜单显示名、实际请求模型与 1M 声明；本地转换代理随实例启动、随实例退出，无需 PrismDock 常驻&lt;/li&gt;&lt;li&gt;帮助菜单新增「反馈问题…」「查看已有反馈」「发行说明」&lt;/li&gt;&lt;/ul&gt;
 &lt;h2&gt;修复&lt;/h2&gt;
-&lt;ul&gt;&lt;li&gt;关闭主窗口不再退出应用，点击 Dock 图标可重新打开&lt;/li&gt;&lt;li&gt;帮助菜单改为打开 GitHub 主页，不再报错&lt;/li&gt;&lt;li&gt;ChatGPT 实例图标改为底板着色，所选颜色现在能正确显示；已创建的 ChatGPT 实例请在「外观」中重新选择颜色或重建入口以刷新图标&lt;/li&gt;&lt;/ul&gt;</description>
+&lt;ul&gt;&lt;li&gt;关闭主窗口不再退出应用，点击 Dock 图标可重新打开&lt;/li&gt;&lt;li&gt;帮助菜单改为打开 GitHub 主页，不再报错&lt;/li&gt;&lt;li&gt;ChatGPT 实例图标改为底板着色，所选颜色现在能正确显示；已创建的 ChatGPT 实例请在「外观」中重新选择颜色或重建入口以刷新图标&lt;/li&gt;&lt;li&gt;模型映射表格的表头与输入框对齐，输入时占位文字不再移位&lt;/li&gt;&lt;/ul&gt;</description>
         </item>
         <item>
             <title>0.1.2</title>
