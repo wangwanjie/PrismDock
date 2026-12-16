@@ -6,6 +6,20 @@
         <description>PrismDock release feed.</description>
         <language>zh-Hans</language>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Wed, 16 Dec 2026 13:43:12 +0800</pubDate>
+            <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.4</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.4/PrismDock-0.1.4-arm64.dmg" length="4067783" type="application/octet-stream" sparkle:edSignature="L90kzGP1LLstVfDnIThZU4tcZCM83lE4L3k26WRvq9K8JPBA9q0ES4oAXW1/WxQNRWgUvunTRu/+8JCL70gJCg==" />
+            <description>&lt;h2&gt;新增&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;连接预设：可事先添加、编辑 Claude / ChatGPT 的网关连接预设（Base URL、鉴权方式、模型与模型映射、启动代理），新建或编辑实例时直接选用；密钥存入钥匙串；预设修改后，使用旧值的实例会提示并可一键同步&lt;/li&gt;&lt;li&gt;颜色支持取色器：7 种预设色之外可以选择任意颜色&lt;/li&gt;&lt;li&gt;自定义图标：可以选择图片或任意应用作为实例图标，支持拖放；新增裁剪面板，可拖动、缩放，并按 macOS 图标规范（留白、连续圆角）生成图标&lt;/li&gt;&lt;li&gt;跟随原版更新：Claude / ChatGPT 原版升级后，从入口启动或打开 PrismDock 时自动重建实验副本与入口图标；副本被应用内更新器升级到更高版本时直接沿用，不回退版本&lt;/li&gt;&lt;li&gt;PrismDock 升级后自动刷新已安装的入口&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;修复&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;实验模式下把运行中的实例固定到 Dock，退出后再从 Dock 打开会使用原版资料的问题：现在固定到 Dock 的就是实例本身，点击按实例自己的资料启动，始终只有一个 Dock 图标&lt;/li&gt;&lt;li&gt;修改实例颜色或图标后 Dock 上的图标不更新，必须退出并解除固定的问题；实例运行中也能更换&lt;/li&gt;&lt;li&gt;清除编译警告&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Tue, 15 Dec 2026 19:31:07 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.3</link>
