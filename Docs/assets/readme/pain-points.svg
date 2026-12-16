@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2226"/>
+      <stop offset="1" stop-color="#2a1c20"/>
+    </linearGradient>
+    <linearGradient id="good" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3330"/>
+      <stop offset="1" stop-color="#18262a"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset=".33" stop-color="#2fd4c0"/>
+      <stop offset=".66" stop-color="#f5b83d"/>
+      <stop offset="1" stop-color="#f0569a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" rx="28" fill="#181a20"/>
+
+  <!-- 左栏：以前 -->
+  <rect x="32" y="32" width="430" height="496" rx="20" fill="url(#bad)" stroke="#5a3238"/>
+  <text x="60" y="78" font-size="24" font-weight="700" fill="#ff8a8a">以前：一台 Mac 一个 Claude</text>
+  <g font-size="16" fill="#e8d6d8">
+    <g transform="translate(60,112)">
+      <circle cx="10" cy="10" r="10" fill="#ff6b6b"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1c20">1</text>
+      <text x="32" y="15" font-weight="600" fill="#ffd2d2">账号 / 网关来回切换</text>
+      <text x="32" y="40" fill="#bfa9ac">官方账号、公司网关、自建中转只能择一，</text>
+      <text x="32" y="62" fill="#bfa9ac">切换要退出应用、改配置、再重开</text>
+    </g>
+    <g transform="translate(60,200)">
+      <circle cx="10" cy="10" r="10" fill="#ff6b6b"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1c20">2</text>
+      <text x="32" y="15" font-weight="600" fill="#ffd2d2">多开靠脚本，图标全一样</text>
+      <text x="32" y="40" fill="#bfa9ac">终端里敲参数启动，Dock 上一排相同的</text>
+      <text x="32" y="62" fill="#bfa9ac">橙色图标，分不清哪个是哪个</text>
+    </g>
+    <g transform="translate(60,288)">
+      <circle cx="10" cy="10" r="10" fill="#ff6b6b"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1c20">3</text>
+      <text x="32" y="15" font-weight="600" fill="#ffd2d2">手改 JSON，密钥明文散落</text>
+      <text x="32" y="40" fill="#bfa9ac">Base URL、Token、模型列表靠手写，</text>
+      <text x="32" y="62" fill="#bfa9ac">写错一个字段就整份配置失效</text>
+    </g>
+    <g transform="translate(60,376)">
+      <circle cx="10" cy="10" r="10" fill="#ff6b6b"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1c20">4</text>
+      <text x="32" y="15" font-weight="600" fill="#ffd2d2">协议不通，GPT 模型用不上</text>
+      <text x="32" y="40" fill="#bfa9ac">Claude Desktop 只认 Anthropic 接口，</text>
+      <text x="32" y="62" fill="#bfa9ac">手头的 OpenAI 网关接不进来</text>
+    </g>
+    <g transform="translate(60,464)">
+      <circle cx="10" cy="10" r="10" fill="#ff6b6b"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1c20">5</text>
+      <text x="32" y="15" font-weight="600" fill="#ffd2d2">原版一更新，副本就失效</text>
+      <text x="32" y="40" fill="#bfa9ac">改过的副本落后版本，或误用默认资料目录</text>
+    </g>
+  </g>
+
+  <!-- 中间棱镜箭头 -->
+  <g transform="translate(480,280)">
+    <polygon points="-14,-22 14,0 -14,22" fill="url(#prism)"/>
+  </g>
+
+  <!-- 右栏：现在 -->
+  <rect x="498" y="32" width="430" height="496" rx="20" fill="url(#good)" stroke="#2c5550"/>
+  <text x="526" y="78" font-size="24" font-weight="700" fill="#6ee7c8">现在：每个身份一个彩色 App</text>
+  <g font-size="16">
+    <g transform="translate(526,112)">
+      <circle cx="10" cy="10" r="10" fill="#3dd6a8"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#18262a">✓</text>
+      <text x="32" y="15" font-weight="600" fill="#d2fff1">多个实例同时运行</text>
+      <text x="32" y="40" fill="#a9c7c1">每个实例独立资料目录与网关配置，</text>
+      <text x="32" y="62" fill="#a9c7c1">与原版 Claude / ChatGPT 并行不打架</text>
+    </g>
+    <g transform="translate(526,200)">
+      <circle cx="10" cy="10" r="10" fill="#3dd6a8"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#18262a">✓</text>
+      <text x="32" y="15" font-weight="600" fill="#d2fff1">双击彩色图标直接打开</text>
+      <text x="32" y="40" fill="#a9c7c1">Finder、Spotlight、Dock 按颜色区分，</text>
+      <text x="32" y="62" fill="#a9c7c1">重复双击只前置已有窗口</text>
+    </g>
+    <g transform="translate(526,288)">
+      <circle cx="10" cy="10" r="10" fill="#3dd6a8"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#18262a">✓</text>
+      <text x="32" y="15" font-weight="600" fill="#d2fff1">图形界面配置，密钥受保护</text>
+      <text x="32" y="40" fill="#a9c7c1">模型自动发现，预设一键填入；密钥只写入</text>
+      <text x="32" y="62" fill="#a9c7c1">0600 网关文件或钥匙串</text>
+    </g>
+    <g transform="translate(526,376)">
+      <circle cx="10" cy="10" r="10" fill="#3dd6a8"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#18262a">✓</text>
+      <text x="32" y="15" font-weight="600" fill="#d2fff1">内置转换代理，Claude 用 GPT</text>
+      <text x="32" y="40" fill="#a9c7c1">Sonnet / Opus / Haiku 各档位映射到</text>
+      <text x="32" y="62" fill="#a9c7c1">任意 OpenAI 兼容模型，流式输出照常</text>
+    </g>
+    <g transform="translate(526,464)">
+      <circle cx="10" cy="10" r="10" fill="#3dd6a8"/><text x="10" y="15" text-anchor="middle" font-size="13" font-weight="700" fill="#18262a">✓</text>
+      <text x="32" y="15" font-weight="600" fill="#d2fff1">跟随原版自动重建</text>
+      <text x="32" y="40" fill="#a9c7c1">原版只读不改签名，升级后入口与副本自动刷新</text>
+    </g>
+  </g>
+</svg>

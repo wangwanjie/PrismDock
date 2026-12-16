@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b93a7"/>
+    </marker>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b9dff"/><stop offset="1" stop-color="#2f6fe0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c64e"/><stop offset="1" stop-color="#d79b1c"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e98a62"/><stop offset="1" stop-color="#c9603c"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="500" rx="28" fill="#181a20"/>
+  <text x="40" y="56" font-size="22" font-weight="700" fill="#eef1f7">双击入口之后发生了什么</text>
+  <text x="40" y="84" font-size="15" fill="#8b93a7">整个过程不需要打开 PrismDock、终端或任何后台服务</text>
+
+  <!-- 第 1 列：入口 -->
+  <g transform="translate(40,120)">
+    <rect width="220" height="330" rx="18" fill="#22252e" stroke="#343947"/>
+    <text x="20" y="36" font-size="13" font-weight="700" fill="#8b93a7" letter-spacing="1">① 入口 App</text>
+    <rect x="20" y="56" width="56" height="56" rx="14" fill="url(#blue)"/>
+    <text x="48" y="93" text-anchor="middle" font-size="30" fill="#fff">✳</text>
+    <text x="90" y="80" font-size="15" font-weight="600" fill="#eef1f7">Claude 工作.app</text>
+    <text x="90" y="102" font-size="13" fill="#8b93a7">蓝色 · /Applications</text>
+    <rect x="20" y="128" width="56" height="56" rx="14" fill="url(#gold)"/>
+    <text x="48" y="165" text-anchor="middle" font-size="30" fill="#fff">✳</text>
+    <text x="90" y="152" font-size="15" font-weight="600" fill="#eef1f7">Claude 个人.app</text>
+    <text x="90" y="174" font-size="13" fill="#8b93a7">金色 · /Applications</text>
+    <line x1="20" y1="208" x2="200" y2="208" stroke="#343947"/>
+    <text x="20" y="236" font-size="13" fill="#b7bdcc">Finder 双击</text>
+    <text x="20" y="260" font-size="13" fill="#b7bdcc">Spotlight 搜索</text>
+    <text x="20" y="284" font-size="13" fill="#b7bdcc">Dock 点击</text>
+    <text x="20" y="308" font-size="13" fill="#b7bdcc">都能直接启动</text>
+  </g>
+
+  <line x1="262" y1="285" x2="300" y2="285" stroke="#8b93a7" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 第 2 列：启动器 -->
+  <g transform="translate(304,120)">
+    <rect width="250" height="330" rx="18" fill="#22252e" stroke="#4f8cff" stroke-opacity=".6"/>
+    <text x="20" y="36" font-size="13" font-weight="700" fill="#7fb0ff" letter-spacing="1">② PrismLauncher</text>
+    <g font-size="14" fill="#dfe3ec">
+      <text x="20" y="74">读取实例清单</text>
+      <text x="20" y="96" font-size="12.5" fill="#8b93a7">颜色、网关、资料目录</text>
+      <text x="20" y="134">检查原版版本</text>
+      <text x="20" y="156" font-size="12.5" fill="#8b93a7">升级后自动重建副本与图标</text>
+      <text x="20" y="194">已在运行？</text>
+      <text x="20" y="216" font-size="12.5" fill="#8b93a7">只前置该实例窗口</text>
+      <text x="20" y="254">按需拉起转换代理</text>
+      <text x="20" y="276" font-size="12.5" fill="#8b93a7">随实例启动、随实例退出</text>
+      <text x="20" y="314" font-size="12.5" fill="#8b93a7">Swift 原生 · 无 Python / AppleScript</text>
+    </g>
+  </g>
+
+  <line x1="556" y1="200" x2="594" y2="170" stroke="#8b93a7" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="556" y1="370" x2="594" y2="390" stroke="#8b93a7" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 第 3 列：运行实例 -->
+  <g transform="translate(598,120)">
+    <rect width="322" height="150" rx="18" fill="#1f2a3a" stroke="#4f8cff" stroke-opacity=".5"/>
+    <text x="20" y="36" font-size="13" font-weight="700" fill="#7fb0ff" letter-spacing="1">③ Claude 工作（独立实例）</text>
+    <text x="20" y="66" font-size="13.5" fill="#dfe3ec">资料目录  Claude-工作/</text>
+    <text x="20" y="90" font-size="13.5" fill="#dfe3ec">网关配置  Claude-工作-3p/configLibrary</text>
+    <text x="20" y="114" font-size="13.5" fill="#dfe3ec">密钥文件权限 0600，仅当前用户可读</text>
+    <text x="20" y="136" font-size="12.5" fill="#8b93a7">可选 APFS 染色副本，Dock 图标同步换色</text>
+
+    <rect y="180" width="322" height="150" rx="18" fill="#2a2420" stroke="#c9603c" stroke-opacity=".5"/>
+    <rect x="20" y="200" width="40" height="40" rx="10" fill="url(#orange)"/>
+    <text x="40" y="227" text-anchor="middle" font-size="22" fill="#fff">✳</text>
+    <text x="74" y="216" font-size="13" font-weight="700" fill="#f0a283" letter-spacing="1">原版 Claude（照常运行）</text>
+    <text x="74" y="236" font-size="12.5" fill="#8b93a7">/Applications/Claude.app</text>
+    <text x="20" y="270" font-size="13.5" fill="#dfe3ec">图标、Info.plist、签名一律不改</text>
+    <text x="20" y="294" font-size="13.5" fill="#dfe3ec">默认资料目录 Claude/ 不写入</text>
+    <text x="20" y="318" font-size="12.5" fill="#8b93a7">官方更新器照常工作</text>
+  </g>
+</svg>
