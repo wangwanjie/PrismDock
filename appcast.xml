@@ -6,6 +6,18 @@
         <description>PrismDock release feed.</description>
         <language>zh-Hans</language>
         <item>
+            <title>0.1.5</title>
+            <pubDate>Mon, 21 Dec 2026 23:15:22 +0800</pubDate>
+            <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.5</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.5/PrismDock-0.1.5-arm64.dmg" length="4093921" type="application/octet-stream" sparkle:edSignature="ft1pvkON3DuVJr7GB3dZy83KDw4mrkov+5ayGHA3nwmVr6r9FCNuLW76+X9gD8pJ44nYL94pSnLdFNOWO2j+AA==" />
+            <description>&lt;h2&gt;新增&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;侧栏实例支持右键菜单：启动 / 显示窗口 / 修复入口、请求退出、刷新状态、在 Finder 中显示入口、打开资料目录、拷贝目录标识、解除管理、彻底删除；对未选中的实例也能直接操作&lt;/li&gt;&lt;li&gt;彻底删除实例：永久删除实例的资料目录（含登录态、会话与保存的网关密钥），并移除入口与实验副本；操作前需二次确认，无法撤销&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>0.1.4</title>
             <pubDate>Wed, 16 Dec 2026 13:43:12 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.4</link>
