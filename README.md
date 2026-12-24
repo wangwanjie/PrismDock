@@ -15,12 +15,21 @@
 </p>
 
 <p align="center">
-  <img src="Docs/assets/readme/dock.png" width="860" alt="Dock 上同时运行原版 Claude、ChatGPT 与多个彩色实例">
+  <a href="https://github.com/wangwanjie/PrismDock/releases/latest/download/PrismDock-arm64.dmg"><b>⬇️ 免费下载 DMG（约 4 MB，Apple 芯片）</b></a>
+  &nbsp;·&nbsp; <a href="#快速开始">快速开始</a>
+  &nbsp;·&nbsp; <a href="#常见问题">常见问题</a>
+  &nbsp;·&nbsp; <a href="https://github.com/wangwanjie/PrismDock/issues">反馈</a>
 </p>
 
-PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**：每个实例是「应用程序」里一个带专属颜色的 `Claude <名称>.app`，拥有自己的资料目录、登录状态和网关配置。配置一次之后，双击彩色图标就能打开对应实例，原版 Claude / ChatGPT 可以同时运行，重复双击只会前置已有窗口。
+<p align="center">
+  <img src="Docs/assets/readme/demo.gif" width="860" alt="选择颜色创建 Claude Work，双击图标，与 Claude Personal 同时运行">
+</p>
 
-全部基于 macOS 原生技术（SwiftUI、AppKit、Foundation、Security、CryptoKit），运行时无需 Python、AppleScript、Xcode 或后台服务。
+Dock 里一排一模一样的 Claude，哪个是公司的？PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例**：每个实例是一个带专属颜色的 App（例如蓝色的 `Claude Work.app`），拥有自己的资料目录、登录状态和网关配置，可以与原版同时运行。配置一次，以后双击彩色图标就能打开。
+
+- **原版零改动**：Claude / ChatGPT 的程序文件、签名和默认资料保持原样
+- **密钥留在本机**：只写入仅当前用户可读的配置文件，预设密钥存钥匙串
+- **安装放心**：Developer ID 签名并通过 Apple 公证，Swift 原生实现，运行时无需脚本或终端
 
 ## 为什么需要 PrismDock
 
@@ -38,7 +47,7 @@ PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**�
 ## 界面一览
 
 <p align="center">
-  <img src="Docs/assets/readme/main-window.png" width="820" alt="PrismDock 主窗口">
+  <img src="Docs/assets/readme/main-window.png" width="820" alt="PrismDock 主窗口：侧栏列出蓝、金、绿、紫各色实例">
 </p>
 
 左侧栏集中管理全部内容：**原版**（只读查看位置、版本、签名与运行状态）、**实例**（颜色、网关、模型映射与运行状态一目了然）、**连接预设**，以及**发现的已有实例**（可一键接管旧脚本创建的实例）。
@@ -53,7 +62,11 @@ PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**�
 
 图标从本机安装的原版图标实时着色生成：Claude 图标做色相替换，保留原有明暗与质感；ChatGPT 图标把浅色底板换成目标色、logo 转为白色。7 种预设色之外，还可以用取色器选任意颜色，或者拖入任意图片、任意 App 作为图标，并在裁剪面板里按 macOS 图标规范（留白、连续圆角）调整。
 
-开启「Dock 图标换色」后，PrismDock 会准备一份 APFS 染色副本（几乎不占额外空间），运行中的 Dock 图标同样是实例的颜色。把运行中的图标固定到 Dock 后，实例退出时这个位置换成同图标的占位入口，点击仍按本实例资料启动，Dock 上始终只有一个图标。
+<p align="center">
+  <img src="Docs/assets/readme/dock.png" width="860" alt="Dock 上同时运行原版 Claude、ChatGPT 与多个彩色实例">
+</p>
+
+入口图标默认就是彩色的；让**运行中**的 Dock 图标也换色是可选的实验功能，在实例的「外观与入口」中开启。开启后，PrismDock 会准备一份 APFS 染色副本（几乎不占额外空间），运行中的 Dock 图标同样是实例的颜色。把运行中的图标固定到 Dock 后，实例退出时这个位置换成同图标的占位入口，点击仍按本实例资料启动，Dock 上始终只有一个图标。
 
 ### 🧭 双击即开，原版零改动
 
@@ -86,7 +99,8 @@ PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**�
 - **入口修复**：入口损坏或被移动后一键重建。
 - **诊断**：只读展示配置模式、所选条目、主机、版本与实际路径，排查问题时直接对照。
 
-## 完整功能清单
+<details>
+<summary><b>完整功能清单</b></summary>
 
 | 能力 | 说明 |
 |---|---|
@@ -98,12 +112,14 @@ PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**�
 | Claude 用 GPT 模型 | Sonnet / Opus / Fable / Haiku 各档位映射到 OpenAI 兼容模型，本地转换代理随实例启停 |
 | 代理设置 | 实例启动时可附带代理参数 |
 | 连接预设 | 常用 Claude / ChatGPT 网关存为预设，密钥存钥匙串；从预设填入、从实例存为预设、旧值提示与一键同步 |
-| Dock 图标换色 | APFS 染色副本让运行中的 Dock 图标同样换色；固定到 Dock 后始终只有一个图标 |
+| Dock 图标换色（实验） | APFS 染色副本让运行中的 Dock 图标同样换色；固定到 Dock 后始终只有一个图标 |
 | 接管已有实例 | 发现旧脚本创建的实例并接管，保留原有配置 |
 | 跟随原版更新 | 原版升级后自动重建副本与入口图标；副本已是更高版本时直接沿用 |
 | 入口修复 | 入口损坏或被移动后一键重建；PrismDock 升级后自动刷新已安装入口 |
 | 诊断 | 只读展示配置模式、所选条目、主机、版本与实际路径 |
 | 可恢复写入 | 事务日志保障写入，中断后自动完成或回滚 |
+
+</details>
 
 ## 下载
 
@@ -117,8 +133,12 @@ PrismDock 为 Claude Desktop 与 ChatGPT 桌面版创建**独立实例入口**�
 
 ## 快速开始
 
+<p align="center">
+  <img src="Docs/assets/readme/new-instance.png" width="620" alt="新建实例：选择颜色与安装位置">
+</p>
+
 1. 打开 PrismDock，点击「新建实例…」（⌘N）。
-2. 选择 Claude 或 ChatGPT，填写名称、选择颜色，按需配置 Gateway 地址、鉴权方式与模型，或直接「从预设填入」。Claude 使用 GPT 模型时开启「经本地转换代理」并填写模型映射。
+2. 选择 Claude 或 ChatGPT，填写名称（字母、数字、下划线或连字符，如 `Work`）、选择颜色，按需配置 Gateway 地址、鉴权方式与模型，或直接「从预设填入」。Claude 使用 GPT 模型时开启「经本地转换代理」并填写模型映射。
 3. 选择安装位置（优先 `/Applications`，无权限时用 `~/Applications`），创建并启动。
 4. 之后直接双击 `Claude <名称>.app`，PrismDock 本身可以保持关闭。
 
@@ -137,4 +157,20 @@ PrismDock 内置 [Sparkle](https://sparkle-project.org) 自动更新：启动后
 - macOS 14.0 及以上，Apple 芯片
 - 已安装 Claude Desktop 或 ChatGPT 桌面版
 
-> 多个实例仍可能共享 `~/.claude/`、钥匙串身份、系统网络与 `claude://` 回调。首次官方登录时，建议先退出其他 Claude 实例。
+## 常见问题
+
+**会影响我正在用的 Claude / ChatGPT 吗？**
+原版的程序文件、签名和默认资料目录都保持原样，官方更新照常工作。
+
+**各实例之间完全隔离吗？**
+对话、登录状态与网关配置各自独立。多个实例仍可能共享 `~/.claude/`、钥匙串身份、系统网络与 `claude://` 回调。首次官方登录时，建议先退出其他 Claude 实例，避免登录回调被别的实例接收。
+
+**使用 GPT 模型需要准备什么？**
+需要你自己的 OpenAI 兼容网关地址与密钥，PrismDock 只提供本地协议转换。
+
+**支持 Intel Mac 吗？**
+当前只提供 Apple 芯片版本。
+
+---
+
+PrismDock 是独立的第三方工具，与 Anthropic、OpenAI 无关联。Claude 与 ChatGPT 是其各自所有者的商标。账号与服务的使用请遵守对应平台的条款。

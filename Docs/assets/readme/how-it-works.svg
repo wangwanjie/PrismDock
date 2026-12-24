@@ -23,11 +23,11 @@
     <text x="20" y="36" font-size="13" font-weight="700" fill="#8b93a7" letter-spacing="1">① 入口 App</text>
     <rect x="20" y="56" width="56" height="56" rx="14" fill="url(#blue)"/>
     <text x="48" y="93" text-anchor="middle" font-size="30" fill="#fff">✳</text>
-    <text x="90" y="80" font-size="15" font-weight="600" fill="#eef1f7">Claude 工作.app</text>
+    <text x="90" y="80" font-size="15" font-weight="600" fill="#eef1f7">Claude Work.app</text>
     <text x="90" y="102" font-size="13" fill="#8b93a7">蓝色 · /Applications</text>
     <rect x="20" y="128" width="56" height="56" rx="14" fill="url(#gold)"/>
     <text x="48" y="165" text-anchor="middle" font-size="30" fill="#fff">✳</text>
-    <text x="90" y="152" font-size="15" font-weight="600" fill="#eef1f7">Claude 个人.app</text>
+    <text x="90" y="152" font-size="15" font-weight="600" fill="#eef1f7">Claude Personal.app</text>
     <text x="90" y="174" font-size="13" fill="#8b93a7">金色 · /Applications</text>
     <line x1="20" y1="208" x2="200" y2="208" stroke="#343947"/>
     <text x="20" y="236" font-size="13" fill="#b7bdcc">Finder 双击</text>
@@ -61,9 +61,9 @@
   <!-- 第 3 列：运行实例 -->
   <g transform="translate(598,120)">
     <rect width="322" height="150" rx="18" fill="#1f2a3a" stroke="#4f8cff" stroke-opacity=".5"/>
-    <text x="20" y="36" font-size="13" font-weight="700" fill="#7fb0ff" letter-spacing="1">③ Claude 工作（独立实例）</text>
-    <text x="20" y="66" font-size="13.5" fill="#dfe3ec">资料目录  Claude-工作/</text>
-    <text x="20" y="90" font-size="13.5" fill="#dfe3ec">网关配置  Claude-工作-3p/configLibrary</text>
+    <text x="20" y="36" font-size="13" font-weight="700" fill="#7fb0ff" letter-spacing="1">③ Claude Work（独立实例）</text>
+    <text x="20" y="66" font-size="13.5" fill="#dfe3ec">资料目录  Claude-Work/</text>
+    <text x="20" y="90" font-size="13.5" fill="#dfe3ec">网关配置  Claude-Work-3p/configLibrary</text>
     <text x="20" y="114" font-size="13.5" fill="#dfe3ec">密钥文件权限 0600，仅当前用户可读</text>
     <text x="20" y="136" font-size="12.5" fill="#8b93a7">可选 APFS 染色副本，Dock 图标同步换色</text>
 
