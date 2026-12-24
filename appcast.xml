@@ -6,6 +6,19 @@
         <description>PrismDock release feed.</description>
         <language>zh-Hans</language>
         <item>
+            <title>0.1.7</title>
+            <pubDate>Thu, 24 Dec 2026 12:39:09 +0800</pubDate>
+            <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.7</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.7/PrismDock-0.1.7-arm64.dmg" length="4112012" type="application/octet-stream" sparkle:edSignature="U1xXNLNNY93NSHmNXrP8nXD2Zd4HGyYr3HtGjwWNCnyxkj6eq1Y4coIMN3JrE5EP+ePPVOP+F5aoO6WM+mNdAg==" />
+            <description>&lt;h2&gt;修复&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;修复升级 PrismDock 后，运行中的 Claude 实例仍使用旧版本地转换代理的问题：打开新版 PrismDock 后会自动更换代理，无需重启实例；代理正在处理请求时会等待空闲再更换&lt;/li&gt;&lt;li&gt;修复升级后已安装的实例入口未自动更新的问题：现在每次升级后首次打开 PrismDock 都会自动重建入口&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;从 0.1.6 及更早版本升级时，旧代理无法上报是否空闲，会被直接更换，正在输出的回复可能中断一次，建议在实例空闲时升级。&lt;/p&gt;</description>
+        </item>
+        <item>
             <title>0.1.6</title>
             <pubDate>Thu, 24 Dec 2026 11:56:02 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.6</link>
