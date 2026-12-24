@@ -6,6 +6,18 @@
         <description>PrismDock release feed.</description>
         <language>zh-Hans</language>
         <item>
+            <title>0.1.6</title>
+            <pubDate>Thu, 24 Dec 2026 11:56:02 +0800</pubDate>
+            <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.6</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.6/PrismDock-0.1.6-arm64.dmg" length="4093845" type="application/octet-stream" sparkle:edSignature="eQ0AzMBTjyX9jmlVUVm8FhQiTnhi8Ly0Q0wmFeUo045pVYUlECH4mxprxJJJIM81sogR0tP6Xx3d1RJoYZI3AA==" />
+            <description>&lt;h2&gt;修复&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;修复 Claude 实例经本地转换代理使用 GPT 模型（OpenAI Responses 格式）时，网关检查报错「Gateway rejected model」（HTTP 400，&lt;code&gt;max_output_tokens&lt;/code&gt; 低于最小值 16）&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>0.1.5</title>
             <pubDate>Mon, 21 Dec 2026 23:15:22 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.5</link>
