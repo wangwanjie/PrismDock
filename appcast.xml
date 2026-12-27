@@ -6,6 +6,19 @@
         <description>PrismDock release feed.</description>
         <language>zh-Hans</language>
         <item>
+            <title>0.1.8</title>
+            <pubDate>Sun, 27 Dec 2026 22:30:00 +0800</pubDate>
+            <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.8</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/PrismDock/releases/download/v0.1.8/PrismDock-0.1.8-arm64.dmg" length="4128618" type="application/octet-stream" sparkle:edSignature="LizlGlch6i4L4YqYfN1jfWW+ETid01mB61ghZCcbE0ZIdscW7HOtDJSWVgVOTtnhfb0uV4CFaT8RtH7G1fCVDw==" />
+            <description>&lt;h2&gt;修复&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;修复使用染色副本（实验模式）时，原版 Claude 可能一直更新失败、提示「Update didn't complete」的问题：副本与原版共用更新目录，副本检查更新会清掉原版已下载的更新包。现在从入口启动副本时会关闭该副本的内置更新，由原版负责更新，副本照旧自动跟随重建；关闭实验模式后自动恢复&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;升级后请先打开一次 PrismDock，再退出并从入口重新启动正在运行的 Claude 实例，修复才会生效。选用 CC Switch 等外部条目的实例不会被自动改动，需要在该条目中自行添加 &lt;code&gt;"disableAutoUpdates": true&lt;/code&gt;。&lt;/p&gt;</description>
+        </item>
+        <item>
             <title>0.1.7</title>
             <pubDate>Thu, 24 Dec 2026 12:39:09 +0800</pubDate>
             <link>https://github.com/wangwanjie/PrismDock/releases/tag/v0.1.7</link>
